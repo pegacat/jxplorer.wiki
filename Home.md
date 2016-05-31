@@ -1,5 +1,7 @@
 # Welcome to JXplorer!
 
+JXplorer is a fully featured free LDAP browser, which has been an open source project since 2002 (!).  It has LDIF support, security (inc TLS, SASL & GSSAPI), is translated into many languages (inc. Chinese), has online help, user forms and many other features... 
+
 ## Quick Links:
 * Our full project page is at <http://jxplorer.org>.
 * Commercial version ($10) at <http://jxworkbench.com>.
@@ -8,7 +10,7 @@
 [![Download JXplorer](http://jxplorer.org/get_jxw.png)](http://jxworkbench.com)
 [![Get JXplorer](http://jxplorer.org/get_jx.png)](http://jxplorer.org)
 
-JXplorer is a fully featured LDAP browser, which has been an open source project since 2002 (!).  It's pretty stable, and supports:
+
 
 ## Features
 
