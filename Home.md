@@ -1,0 +1,49 @@
+# Welcome to JXplorer!
+
+Our full project page is at [JXplorer.org](http://jxplorer.org).
+
+JXplorer is a fully featured LDAP browser, which has been an open source project since 2002 (!).  It's pretty stable, and supports:
+
+## Features
+
+* LDAP add/delete/copy/modify
+* tree copy, move and delete
+* Drag-n-drop editing
+* Complex searching including full LDAP filter support
+* UI for search filter construction (which can also show the raw LDAP search filter)
+* SSL/TLS support
+* SASL Authentication
+* Full i18n/Unicode support
+* Hungarian, French and German
+* Traditional and Simplified Chinese
+* UTF8 allowed in DNs
+* Schema support
+* Supports complex DNs
+* Paged results
+* Extensive Help System
+* LDIF import/export
+* Offline LDIF file editing
+* DSML support
+* version 2 LDAP support
+* Configurable HTML templates/forms
+* Themes / Skinning
+* Pluggale Editors
+* Pluggable Security Providers
+* Multi Valued RDNs
+* Binary Attributes
+* Certificate keystore
+* Supports Client keys and Certs
+* GSSAPI support
+* Multiple Browser Windows
+* An Admin Guide
+ 
+## Commercial Version / Support
+A commercial version is available which adds enterprise reporting, supports csv imports and exporting to formats such as excel and pdf, and complex non-ldap-standard 'find and replace' operations.
+
+If you want these features, or just want to show your support for the development of the open source version, visit the commercial site at [JXworkbench.com](http://jxworkbench.com).
+
+## Github Version
+
+This is our first deployment to github, after spending many years at Sourceforge.
+
+The current release for 2016 is 3.3.1.2.
