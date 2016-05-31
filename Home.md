@@ -5,6 +5,9 @@
 * Commercial version ($10) at <http://jxworkbench.com>.
 * Install Packages available for most common platforms at: [sourceforge download](https://sourceforge.net/projects/jxplorer/files/) 
 
+![Download JXplorer](http://jxplorer.org/get_jxw.png)
+![Get JXplorer](http://jxplorer.org/get_jx.png)
+
 JXplorer is a fully featured LDAP browser, which has been an open source project since 2002 (!).  It's pretty stable, and supports:
 
 ## Features
