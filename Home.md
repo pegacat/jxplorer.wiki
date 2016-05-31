@@ -40,7 +40,7 @@ JXplorer is a fully featured LDAP browser, which has been an open source project
 ## Commercial Version / Support
 A commercial version is available which adds enterprise reporting, supports csv imports and exporting to formats such as excel and pdf, and complex non-ldap-standard 'find and replace' operations.
 
-If you want these features, or just want to show your support for the development of the open source version, visit the commercial site at [JXworkbench.com](http://jxworkbench.com).
+If you want these features, if you need a support contract, or you just want to make a small donation to assist the development of the open source version, visit the commercial site at [JXworkbench.com](http://jxworkbench.com)!
 
 ## Github Version
 
