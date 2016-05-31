@@ -15,7 +15,7 @@ JXplorer is a fully featured free LDAP browser, which has been an open source pr
 ## Features
 
 * LDAP add/delete/copy/modify
-* tree copy, move and delete
+* Tree copy, move and delete
 * Drag-n-drop editing
 * Complex searching including full LDAP filter support
 * UI for search filter construction (which can also show the raw LDAP search filter)
@@ -32,7 +32,6 @@ JXplorer is a fully featured free LDAP browser, which has been an open source pr
 * LDIF import/export
 * Offline LDIF file editing
 * DSML support
-* version 2 LDAP support
 * Configurable HTML templates/forms
 * Themes / Skinning
 * Pluggale Editors
@@ -45,7 +44,7 @@ JXplorer is a fully featured free LDAP browser, which has been an open source pr
 * Multiple Browser Windows
 * An Admin Guide
 * Written in java 
-* runs on all modern platforms, with install packages for Windows, OSX, Linux, BSD etc.
+* Runs on all modern platforms, with install packages for Windows, OSX, Linux, BSD etc.
  
 ## Commercial Version / Support
 A commercial version is available which adds enterprise reporting, supports csv imports and exporting to formats such as excel and pdf, and complex non-ldap-standard 'find and replace' operations.
