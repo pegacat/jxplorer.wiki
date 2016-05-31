@@ -44,6 +44,8 @@ JXplorer is a fully featured free LDAP browser, which has been an open source pr
 * GSSAPI support
 * Multiple Browser Windows
 * An Admin Guide
+* Written in java 
+* runs on all modern platforms, with install packages for Windows, OSX, Linux, BSD etc.
  
 ## Commercial Version / Support
 A commercial version is available which adds enterprise reporting, supports csv imports and exporting to formats such as excel and pdf, and complex non-ldap-standard 'find and replace' operations.
