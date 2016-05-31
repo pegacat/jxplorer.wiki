@@ -6,7 +6,7 @@
 * Install Packages available for most common platforms at: [sourceforge download](https://sourceforge.net/projects/jxplorer/files/) 
 
 [![Download JXplorer](http://jxplorer.org/get_jxw.png)](http://jxworkbench.com)
-[![Get JXplorer](http://jxplorer.org/get_jx.png)](http://jxplorer.com)
+[![Get JXplorer](http://jxplorer.org/get_jx.png)](http://jxplorer.org)
 
 JXplorer is a fully featured LDAP browser, which has been an open source project since 2002 (!).  It's pretty stable, and supports:
 
